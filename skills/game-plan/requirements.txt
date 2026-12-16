@@ -1,0 +1,4 @@
+# Python dependencies for Arshis-Game-Design-Pro
+# Pinned to exact versions for reproducible builds
+numpy==1.26.4
+pandas==2.2.1

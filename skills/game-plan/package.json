@@ -1,0 +1,24 @@
+{
+  "name": "Arshis-Game-Design-Pro",
+  "version": "2.5.1",
+  "description": "\u5546\u4e1a\u7ea7\u6e38\u620f\u7b56\u5212\u4e13\u4e1a\u5de5\u5177 - \u5b8c\u6574\u7b56\u5212\u6848\u751f\u6210/\u8bc4\u5ba1/\u4e16\u754c\u89c2\u7ba1\u7406",
+  "main": "index.js",
+  "type": "module",
+  "openclaw": {
+    "plugin": {
+      "id": "Arshis-Game-Design-Pro",
+      "name": "Arshis Game Design Pro",
+      "description": "\u5546\u4e1a\u7ea7\u6e38\u620f\u7b56\u5212\u4e13\u4e1a\u5de5\u5177",
+      "version": "1.0.0",
+      "author": "Arshis"
+    }
+  },
+  "keywords": [
+    "game-design",
+    "planning",
+    "worldview",
+    "gdd",
+    "openclaw"
+  ],
+  "license": "MIT"
+}

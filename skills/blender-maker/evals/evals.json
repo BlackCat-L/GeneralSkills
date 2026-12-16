@@ -1,0 +1,38 @@
+{
+  "skill": "blender-code-modeling-render",
+  "needs_human_review": false,
+  "cases": [
+    {
+      "id": "happy-01",
+      "kind": "happy",
+      "prompt": "用 bpy 脚本建模一辆科幻运输车并按电影感布光渲染，帮我规划完整流程和脚本骨架",
+      "trigger_expected": true,
+      "pass_criteria": [
+        "Uses the Skill's documented workflow and bundled resources",
+        "Produces a verifiable result or clearly identifies the blocker"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "edge-01",
+      "kind": "edge",
+      "prompt": "我没有参考图，只有一个文字描述，能用代码在 Blender 里建模吗？需要哪些前置信息",
+      "trigger_expected": true,
+      "pass_criteria": [
+        "Uses the Skill's documented workflow and bundled resources",
+        "Produces a verifiable result or clearly identifies the blocker"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-01",
+      "kind": "mis-trigger",
+      "prompt": "帮我用 Blender 界面手动雕一个陶瓷花瓶，只要好看就行",
+      "trigger_expected": false,
+      "pass_criteria": [
+        "Does not invoke or rely on this Skill for an unrelated nearby request"
+      ],
+      "status": "not-run"
+    }
+  ]
+}

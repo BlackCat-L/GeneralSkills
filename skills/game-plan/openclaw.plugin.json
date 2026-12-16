@@ -1,0 +1,50 @@
+{
+  "name": "Arshis-Game-Design-Pro",
+  "version": "2.5.1",
+  "description": "Commercial-grade game design tool supporting complete design document generation, review suggestions, worldview management, numerical design, and requirements documentation. Suitable for full-cycle game development.",
+  "author": "TaylliSun (Arshis)",
+  "license": "MIT",
+  "main": "index.js",
+  "engines": {
+    "openclaw": ">=2026.4.0"
+  },
+  "dependencies": {
+    "python": ">=3.9",
+    "pip": [
+      "numpy==1.26.4",
+      "pandas==2.2.1"
+    ]
+  },
+  "features": {
+    "design_generation": true,
+    "review_suggestions": true,
+    "worldview_management": true,
+    "numerical_design": true,
+    "requirements_docs": true,
+    "template_system": true,
+    "consistency_check": true,
+    "feedback_learning": true,
+    "market_analysis": true,
+    "monetization_design": true
+  },
+  "scripts": {
+    "generate": "scripts/generator.py",
+    "review": "scripts/reviewer.py",
+    "templates": "scripts/templates.py",
+    "system_design": "scripts/system_design.py",
+    "numeric_balance": "scripts/numeric_balance.py",
+    "story_designer": "scripts/story_designer.py",
+    "dialogue_generator": "scripts/dialogue_generator.py",
+    "worldview_builder": "scripts/worldview_builder.py",
+    "consistency_checker": "scripts/consistency_checker.py",
+    "feedback_learning": "scripts/feedback_learning.py",
+    "creative_engine": "scripts/creative_engine.py",
+    "humanize_output": "scripts/humanize_output.py",
+    "market_analysis": "scripts/market_analysis.py",
+    "monetization_design": "scripts/monetization_design.py"
+  },
+  "config": {
+    "dataPath": "~/.openclaw/data/game-design",
+    "outputPath": "~/.openclaw/workspace/game-design-output"
+  }
+}

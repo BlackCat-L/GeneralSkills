@@ -1,0 +1,7 @@
+interface:
+  display_name: "Blender 代码建模与渲染通用流程"
+  short_description: "用 bpy 脚本按阶段完成 Blender 代码建模与渲染"
+  default_prompt: "用 $blender-code-modeling-render 按通用流程完成 Blender 代码建模与渲染任务。"
+
+policy:
+  allow_implicit_invocation: true
