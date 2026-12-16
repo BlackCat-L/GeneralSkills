@@ -7,3 +7,7 @@ Thumbs.db
 *.pyc
 *.log
 node_modules/
+
+# local scratch (do not upload)
+_compare/
+_packages/

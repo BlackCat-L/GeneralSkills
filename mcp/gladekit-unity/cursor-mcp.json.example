@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "gladekit-unity": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "REPLACE_WITH_YOUR_PROJECT/Assets/Plugins/GladeKit/MCP",
+        "python",
+        "-B",
+        "run_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

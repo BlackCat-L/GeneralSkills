@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "gladekit-unity": {
+      "description": "Unity Editor 实时操控 — GladeKit 插件需在 Assets/Plugins/GladeKit",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "Assets/Plugins/GladeKit/MCP",
+        "python",
+        "-B",
+        "run_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

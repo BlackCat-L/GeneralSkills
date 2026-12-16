@@ -162,3 +162,4 @@ Get-ChildItem .\分类skills\0*\* -Directory | Where-Object {
 |-------|------|
 | `gladekit-unity` | Cursor 操控 Unity 编辑器（MCP） |
 
+> MCP 实体目录：`mcp/gladekit-unity/`（见 `mcp/README.md`）。

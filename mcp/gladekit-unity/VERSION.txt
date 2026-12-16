@@ -1,0 +1,5 @@
+source: D:\company\AIDesktopPet\Assets\Plugins\GladeKit
+packaged: 2026-12-16
+verified: Unity 2022.3.62f3c1, Bridge http://127.0.0.1:8768, Cursor MCP read/write OK
+editor: TcpHttpServer + port fallback + gladekit_bridge_port.txt
+mcp: bridge.py current_bridge_url + TransportError retry + trust_env=False
